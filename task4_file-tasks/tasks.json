@@ -1,0 +1,17 @@
+[
+  {
+    "id": 1,
+    "title": "Learn JS basics",
+    "completed": false
+  },
+  {
+    "id": 2,
+    "title": "Understand CAPM concepts",
+    "completed": false
+  },
+  {
+    "id": 3,
+    "title": "Study CAPM with event-driven JS",
+    "completed": false
+  }
+]
